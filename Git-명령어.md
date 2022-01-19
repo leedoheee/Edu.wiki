@@ -91,7 +91,7 @@ $ git revert [커밋 해시]
 $ git add .
 $ git commit --amend  : 최신 커밋 수정
 
-**4. 브랜치 명령어**
+**4. 브랜치 명령어**
 1) 새로운 브랜치 [브랜치명]을 생성
 $ git branch [브랜치명]
 브랜치 조회하기
@@ -150,13 +150,11 @@ $ git clone [원격 저장소 주소]
 
 8) 원격 저장소의 커밋을 가져오기만 하고 merge하지 않는다
 가져온 branch 내용은 origin/[브랜치] 로 저장됨
-
 $ git fetch
 이후엔 diff 로 비교
 $ git diff test origin/test # 브랜치 이름이 test일 경우 예시
 
 9) 패치로 가져온 정보가 있는 브랜치\[FETCH\_HEAD\]로 이동
-```git
 $ git checkout FETCH_HEAD
 
 10) 패치로 가져온 정보가 있는 브랜치[FETCH_HEAD]를 master 브랜치에 병합한다
